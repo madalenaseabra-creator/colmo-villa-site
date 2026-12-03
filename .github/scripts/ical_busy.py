@@ -4,7 +4,7 @@ A booking is an all-day event of at least MIN_NIGHTS nights. Timed events are ig
 Events whose summary starts with [ORCAMENTO] (accent optional) and transparent events are left free."""
 import json, os, sys, unicodedata, datetime as dt
 
-DEFAULT_OUT = "v16/data/busy.json,v17/data/busy.json"
+DEFAULT_OUT = "v17/data/busy.json,v18/data/busy.json"
 
 def unfold(raw):
     lines = []
